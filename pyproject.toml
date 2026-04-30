@@ -1,0 +1,19 @@
+[project]
+name = "learnerx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "chromadb>=1.5.8",
+    "ddgs>=9.14.1",
+    "fastapi>=0.136.1",
+    "llama-index>=0.14.21",
+    "llama-index-embeddings-ollama>=0.9.0",
+    "llama-index-llms-ollama>=0.10.1",
+    "llama-index-vector-stores-chroma>=0.5.5",
+    "pyyaml>=6.0.3",
+    "trafilatura>=2.0.0",
+    "uvicorn>=0.46.0",
+]
